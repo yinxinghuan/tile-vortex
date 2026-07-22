@@ -1,0 +1,87 @@
+{
+  "guided": {
+    "active": false,
+    "pressure": 0.5622470359307015,
+    "release": 0,
+    "center": [
+      121.3656400720376,
+      390.20297117573654
+    ],
+    "ghostState": "drawing",
+    "rows": 70,
+    "cols": 32
+  },
+  "held": {
+    "active": true,
+    "pressure": 0.9999107945687319,
+    "release": 0,
+    "center": [
+      319.9560400030313,
+      240.07625430700656
+    ],
+    "ghostState": "done",
+    "rows": 70,
+    "cols": 32
+  },
+  "peak": {
+    "active": false,
+    "pressure": 0.021119374111794844,
+    "release": 0.7069269390581717,
+    "center": [
+      291.28472107581,
+      281.80980790136346
+    ],
+    "ghostState": "done",
+    "rows": 70,
+    "cols": 32
+  },
+  "settled": {
+    "active": false,
+    "pressure": 1.0576418430435069e-13,
+    "release": 0,
+    "center": [
+      202.1870187015172,
+      411.5357007705912
+    ],
+    "ghostState": "done",
+    "rows": 70,
+    "cols": 32
+  },
+  "compact": {
+    "active": false,
+    "pressure": 0.7268739855112222,
+    "release": 0,
+    "center": [
+      111.7959256943391,
+      238.29904000152354
+    ],
+    "ghostState": "drawing",
+    "rows": 57,
+    "cols": 32
+  },
+  "baseline": {
+    "state": {
+      "active": false,
+      "pressure": 0,
+      "release": 0,
+      "center": [
+        195,
+        195
+      ],
+      "ghostState": "waiting",
+      "rows": 32,
+      "cols": 32
+    },
+    "hudHidden": true,
+    "ghostHidden": true,
+    "canvas": [
+      390,
+      390
+    ]
+  },
+  "errorState": {
+    "hidden": false,
+    "text": "THE VORTEX COULD NOT OPEN\nCanvas rendering is required."
+  },
+  "errors": []
+}
